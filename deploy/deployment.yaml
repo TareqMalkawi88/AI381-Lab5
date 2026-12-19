@@ -1,4 +1,4 @@
-apiVersion: apps/v1
+﻿apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: churn-api
@@ -21,7 +21,7 @@ spec:
           type: RuntimeDefault
       containers:
         - name: churn-api
-          image: ghcr.io/tareqmalkawi88/ai381-lab5:bad-tag
+          image: ghcr.io/tareqmalkawi88/ai381-lab5:320d60b
           imagePullPolicy: IfNotPresent
           ports:
             - name: http
